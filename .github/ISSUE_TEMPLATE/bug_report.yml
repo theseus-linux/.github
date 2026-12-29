@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report a reproducible defect or regression
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Clear, concise description of the problem.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Architecture (x86_64/aarch64), commit/release ID, Wright version, and host/QEMU details.
+      placeholder: "x86_64, Wright 5.14.0, theseus-repo <sha>"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal commands or configuration needed to trigger the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: What you expected to happen and the exact error output/logs observed.
+    validations:
+      required: true

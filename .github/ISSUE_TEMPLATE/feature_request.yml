@@ -1,0 +1,25 @@
+name: Feature / Design Proposal
+description: Propose a new capability, package, or architectural improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Problem Statement & Motivation
+      description: What problem does this solve, and why does existing functionality fall short?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Design
+      description: Outline the simplest durable design, affected repositories, and verification strategy.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Considered Alternatives
+      description: What simpler or competing options were evaluated and why were they discarded?
+    validations:
+      required: false
